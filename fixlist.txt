@@ -1,0 +1,9 @@
+add ncca football history
+with nba for some reason it does nto resiter a player playing for a team
+allow players to pick the college a player played for
+does not register players playing for certain teams/ only registers them for their more recent team
+allow people to say previous jersey numbers worn and current
+does not register that a player went pro but is in pro database
+allow people to name any team a player has played for college or pro
+allow people to say college teamates(they also could have been teammates for any point of their career)
+
